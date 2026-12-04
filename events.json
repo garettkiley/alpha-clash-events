@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02T10:50:11Z",
+ "generated": "2026-12-04T08:35:38Z",
  "source": "api.xpnetwork.com/search/events",
  "method": "activities=6,394,395 union query=alpha clash; limit=30 offset pagination; dedup by id; private/unpublished/test removed",
  "count": 173,
@@ -3737,8 +3737,8 @@
    "lat": 53.32400089,
    "lng": -0.94554899,
    "games": [
-    "Cosmic Conquest",
-    "Alpha Clash"
+    "Alpha Clash",
+    "Cosmic Conquest"
    ],
    "image": "https://cdn-w.xpnetwork.com/events-main-production-images/1362-20261010123408_6d73e3bb-9601-4944-a191-3f3a086d40fe.jpg",
    "cost": 0,
