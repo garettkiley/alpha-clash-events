@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-04T08:35:38Z",
+ "generated": "2026-12-05T17:57:26Z",
  "source": "api.xpnetwork.com/search/events",
  "method": "activities=6,394,395 union query=alpha clash; limit=30 offset pagination; dedup by id; private/unpublished/test removed",
- "count": 173,
+ "count": 174,
  "events": [
   {
    "id": 66,
@@ -3811,6 +3811,28 @@
    "currency": "USD",
    "capacity": 48,
    "url": "https://xpnetwork.com/events/1676/details"
+  },
+  {
+   "id": 3527,
+   "title": "Demo Day",
+   "start": "2026-12-11T22:00:00Z",
+   "end": "2026-12-12T01:00:00Z",
+   "timezone": "America/Santiago",
+   "type": "casual",
+   "location_type": "physical",
+   "store": "Magicsur Chile",
+   "address": "Seminario 507, Providencia, 7500000, Chile",
+   "city_state": "CL",
+   "lat": -33.44713187,
+   "lng": -70.62860727,
+   "games": [
+    "Alpha Clash"
+   ],
+   "image": "https://cdn-w.xpnetwork.com/events-main-production-images/3527-20261205155341_8520fe59-33f3-456c-9258-737d2fa3c048.jpg",
+   "cost": 0,
+   "currency": "USD",
+   "capacity": 50,
+   "url": "https://xpnetwork.com/events/3527/details"
   }
  ]
 }
